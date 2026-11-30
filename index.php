@@ -50,7 +50,7 @@ require_once __DIR__ . "/includes/header.php";
 
     <form method="post" action="index.php">
         <label for="name">Enter your full name</label>
-        <input type="text" id="name" name="name" value="<?php echo e($name); ?>" placeholder="e.g. Mohamed Abdi Ali" maxlength="30">
+        <input type="text" id="name" name="name" value="<?php echo e($name); ?>" placeholder="e.g. Qali Abdullahi Hassan" maxlength="30">
         <button type="submit" class="btn" name="submit">Start Quiz</button>
     </form>
 </section>
