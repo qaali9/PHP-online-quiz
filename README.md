@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PHP Online Quiz System
 
 Pure PHP project (no JavaScript, no database) built from Chapters 1-4.
@@ -38,3 +39,7 @@ Pure PHP project (no JavaScript, no database) built from Chapters 1-4.
 
 ## Add a question
 Copy a block in `includes/questions.php`, give it a new number, and set `"answer"` to the index (0-3) of the correct option.
+=======
+# PHP-online-quiz
+its only for fun
+>>>>>>> ef8c917eff7f29a2ecec036fd2f885426defe6e9
